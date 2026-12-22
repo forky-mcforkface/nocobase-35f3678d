@@ -21,7 +21,7 @@
     "@formily/shared": "2.x",
     "antd": "5.x",
     "antd-style": "3.7.1",
-    "cron-parser": "4.4.0",
+    "cron-parser": "5.10.1",
     "dayjs": "^1.11.8",
     "lodash": "^4.17.21",
     "react": "^18.2.0",
